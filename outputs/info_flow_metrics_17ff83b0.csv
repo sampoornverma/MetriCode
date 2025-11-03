@@ -1,0 +1,6 @@
+Metric,Value
+TotalFanIn,19
+AvgFanIn,0.59
+TotalFanOut,260
+AvgFanOut,8.12
+AvgInformationFlow,68.72

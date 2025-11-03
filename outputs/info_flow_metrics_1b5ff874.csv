@@ -1,0 +1,7 @@
+Metric,Value
+Total Function Count,32
+Total Fan In,19
+Avg Fan In,0.59
+Total Fan Out,260
+Avg FanOut,8.12
+Avg InformationFlow,68.72
